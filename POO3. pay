@@ -1,0 +1,7 @@
+class InformaciónDiariaClima:
+"""Clase base que representa la información climática de un día"""
+def _init_(self,fecha,temperatura, humedad presion_atmosferica, precipitación):
+Constuctor de la clase InformaciónDiariaClima
+Args:
+fecha(str): fecha en formato 'YYY-MM-DD'
+temperatura (float):
